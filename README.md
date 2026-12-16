@@ -22,9 +22,14 @@ cd frontend-project-44
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Примеры запуска в asciinema:
+
+brain-even: https://asciinema.org/a/U3OFcD3eiUUGgPcH
+
+brain-calc: https://asciinema.org/a/A3dHvZcudtBt49a7
 
 ---
+
 
 <details>
 <summary>Автоматические тесты Хекслета</summary>
