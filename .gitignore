@@ -2,5 +2,4 @@ node_modules/
 
 .idea/
 
-demo.cast
-demo2.cast
+demo/
