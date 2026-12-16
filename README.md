@@ -28,6 +28,8 @@ brain-even: https://asciinema.org/a/U3OFcD3eiUUGgPcH
 
 brain-calc: https://asciinema.org/a/A3dHvZcudtBt49a7
 
+brain-gcd: https://asciinema.org/a/3ysH9HrWWbH89w9D
+
 ---
 
 
