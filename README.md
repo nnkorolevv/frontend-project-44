@@ -32,6 +32,8 @@ brain-gcd: https://asciinema.org/a/3ysH9HrWWbH89w9D
 
 brain-progression: https://asciinema.org/a/h5WVGCc9iJ25vo8W
 
+brain-prime: https://asciinema.org/a/Kq0S9KNM60bOjmtQ
+
 ---
 
 
