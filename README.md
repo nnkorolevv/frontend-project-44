@@ -30,6 +30,8 @@ brain-calc: https://asciinema.org/a/A3dHvZcudtBt49a7
 
 brain-gcd: https://asciinema.org/a/3ysH9HrWWbH89w9D
 
+brain-progression: https://asciinema.org/a/h5WVGCc9iJ25vo8W
+
 ---
 
 
